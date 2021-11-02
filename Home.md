@@ -1,6 +1,6 @@
 # Modeling in the Cloud Workgroup Wiki
 
-Workgroup Charter
+[Workgroup Charter](https://github.com/CMASCenter/modeling-in-the-cloud/wiki/Modeling-in-the-Cloud-Workgroup-Charter)
 
 # Members
 
