@@ -6,5 +6,5 @@
 
 # Meeting Schedules and Minutes
 
-[January 20, 2022]
+[January 20, 2022](https://github.com/CMASCenter/modeling-in-the-cloud/wiki/January-20-2022)
 
