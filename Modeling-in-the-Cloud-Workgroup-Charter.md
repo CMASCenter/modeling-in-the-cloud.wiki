@@ -85,8 +85,8 @@ The workgroup will operate under the following guidelines:
 * The workgroup co-leads shall establish collaboration tools for sharing information and files among the members. The following collaboration tools will be used by the workgroup:
 
 * GitHub will be the primary collaboration tool used by the workgroup
-** The GitHub wiki will be used to collect call notes, meeting minutes, and share member notes on cloud computing activities. 
-** The GitHub repository will be used to share source code and scripts
-** The GitHub Issues will serve as a discussion platform 
+    * The GitHub wiki will be used to collect call notes, meeting minutes, and share member notes on cloud computing activities. 
+    * The GitHub repository will be used to share source code and scripts
+    * The GitHub Issues will serve as a discussion platform 
 
 * A document sharing platform, such as Google Drive, will be used to share large files, documents, and images. 
