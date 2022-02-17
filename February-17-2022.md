@@ -13,7 +13,7 @@ _A standard format will be used by the co-leads to record the proceedings of all
 
 Replace with
 
-_A standard format will be used by the co-leads to provide notes of the proceedings of all meetings_
+_A standard format will be used by the co-leads to document the proceedings of all meetings_
 
 ### Cloud computing use cases
 * UNC
