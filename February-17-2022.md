@@ -2,9 +2,6 @@
 * Brief introduction: review January action items (see below), present agenda
 * Finalize workgroup charter
 * Cloud computing use cases
-> UNC
-> LADCO
-> TCEQ
 * Topics for the March meeting, including developing work group priorities
 
 ## Notes
