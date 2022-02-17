@@ -18,8 +18,10 @@ _A standard format will be used by the co-leads to document the proceedings of a
 ### Cloud computing use cases
 **UNC**
 * Slides
+
 **LADCO**
 * Slides
+
 **TCEQ**
 * Currently running a modeling system in house in the air program, and may need to move it to state IT management; motivated to explore cloud computing, interested in scalable computing
 * Testing on AWS and Azure
