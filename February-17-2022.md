@@ -10,7 +10,13 @@
 ## Notes
 
 ### Finalized Charter
-* Propose removing language about recording each workgroup call; change to: will record calls or presentations as needed
+* Propose removing confusing language under "Communications, Agendas, Notes and Issue Briefs" section:
+
+_A standard format will be used by the co-leads to record the proceedings of all meetings_
+
+Replace with
+
+_A standard format will be used by the co-leads to provide notes of the proceedings of all meetings_
 
 ### Cloud computing use cases
 * UNC
