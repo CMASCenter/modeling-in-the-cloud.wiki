@@ -1,5 +1,3 @@
-Draft November 2021
-
 # Purpose & Objectives
 
 The Air Quality Modeling in the Cloud Workgroup will function as a forum for members of the air quality modeling community to discuss developing and executing modeling projects using on-demand, centralized computing and data servers (i.e., “the cloud”). The workgroup will serve to build and share knowledge in the community on accessing cloud computing services, porting modeling capabilities to the cloud, data transfers, data security, and other key issues for managing and operating air quality modeling projects on the cloud. 
