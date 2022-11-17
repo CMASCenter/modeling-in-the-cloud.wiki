@@ -18,6 +18,7 @@
   * Scaling NWP workloads on AWS to achieve your research goals
   * Use of NOAAs Global Forecast System Data in the Cloud for Community Air Quality Modeling
   * Open-innovation and Open-development Framework for the Unified Forecastsystem - An EPIC Approach
+  * CMAS tutorials on running CMAQ on AQS and Azure
 
 ### Round table updates on cloud computing from the group
 * New or updated work on cloud computing
