@@ -10,7 +10,7 @@
 ### CMAS cloud computing session recap
 * CMAS session on cloud computing
 * Presentations
-** Performance Optimization of the Community Multiscale Air Quality (CMAQ) model on Microsoft Azure
+* * Performance Optimization of the Community Multiscale Air Quality (CMAQ) model on Microsoft Azure
 ** Community Multiscale Air Quality (CMAQ) Modeling and Analysis on the Cloud
 ** Scaling NWP workloads on AWS to achieve your research goals
 ** Use of NOAAs Global Forecast System Data in the Cloud for Community Air Quality Modeling
