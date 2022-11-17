@@ -32,7 +32,7 @@
   * Testing CMAQ and CAMx on different cloud service providers
   * Data transfer and costs tests
   * Gathering data to choose which cloud provider they will use
-  * Running into some issues related to forecasting charges; because they're in the state, they have to go through a state service, which charges an overhead service fee, and their fee is unpredictable; the fee is ~ 100% of the cloud providers
+  * Running into some issues related to forecasting charges; because they're in the state, they have to go through a state service, which charges an overhead service fee, and their fee is unpredictable; the fee is ~ 100% of the cloud provider fees; not cost effective
   * Goal is not to completely replace in-house servers, but to have additional resources to scale as needed  
 * Fahim Sidi (EPA)
   * Collaborating with CMAS on documenting CMAQ on the cloud with AWS and Azure; includes tutorials and documentation; informing development at EPA
@@ -45,7 +45,6 @@
   * External storage: Amazon Snowcone for data distribution can't be connected via USB, has to be used through WIFI or Ethernet
 * Discussion around CMAS developing a modeling instance for production
   * CMAS thinking through design: model versions, maintenance, several different mount points for each piece of software vs 1 mount point
-
 
 ### Public data archives on the cloud
 * Which groups out there are serving data on the cloud? 
