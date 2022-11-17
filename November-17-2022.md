@@ -25,12 +25,35 @@
 
 
 ### Round table updates on cloud computing from the group
-* New or updated work on cloud computing
+* Zac Adelman (LADCO)
+  * Preparing for production modeling in support of ozone attainment strategies
+  * Will have more data to report in the next few months on cost/performance
+* Weining Zhao (TX)
+  * Testing CMAQ and CAMx on different cloud service providers
+  * Data transfer and costs tests
+  * Gathering data to choose which cloud provider they will use
+  * Running into some issues related to forecasting charges; because they're in the state, they have to go through a state service, which charges an overhead service fee, and their fee is unpredictable; the fee is ~ 100% of the cloud providers
+  * Goal is not to completely replace in-house servers, but to have additional resources to scale as needed  
+* Fahim Sidi (EPA)
+  * Collaborating with CMAS on documenting CMAQ on the cloud with AWS and Azure; includes tutorials and documentation; informing development at EPA
+  * Working with AWS on their Open Data program for storing and accessing large datasets with no egress fees
+  * Seeking feedback on what would be helpful in the second phase; e.g., updating CMAQ on the tutorials, post-processing, AMET, VERDI, SMOKE, subsetting domains/analysis workflow
+* Byeong Kim (GA)
+  * 2 instances up and running for testing; moving towards production mode; small instance for development and scripting; large instance for bigger compute jobs
+  * Similar challenges as TX with state agency overhead charges; their charges are based on per instance, complicated by using big HPC clusters with many instances
+  * On Amazon servers EBS is the default on the head node; EBS storage will be wiped out if you terminate the instance unless you specify that it doesn't get wiped out
+  * External storage: Amazon Snowcone for data distribution can't be connected via USB, has to be used through WIFI or Ethernet
+* Discussion around CMAS developing a modeling instance for production
+  * CMAS thinking through design: model versions, maintenance, several different mount points for each piece of software vs 1 mount point
+
 
 ### Public data archives on the cloud
 * Which groups out there are serving data on the cloud? 
 * How to find the catalogs and access these data? 
+* Talk about this on the next call
 
 ### Call frequency: shift to every other month?
+* Next call January 19, then every other month after
 
 ### Next/Future Meeting Ideas
+* Reach out to Patrick Campbell to give his CMAS presentation to this group in the spring
