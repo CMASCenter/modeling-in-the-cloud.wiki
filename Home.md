@@ -13,3 +13,5 @@
 [March 17, 2022](https://github.com/CMASCenter/modeling-in-the-cloud/wiki/March-17-2022)
 
 [April 21, 2022](https://github.com/CMASCenter/modeling-in-the-cloud/wiki/April-21-2022)
+
+[November 17, 2022](https://github.com/CMASCenter/modeling-in-the-cloud/wiki/November-17-2022)
