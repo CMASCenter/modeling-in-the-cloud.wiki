@@ -19,6 +19,10 @@
   * Use of NOAAs Global Forecast System Data in the Cloud for Community Air Quality Modeling
   * Open-innovation and Open-development Framework for the Unified Forecastsystem - An EPIC Approach
   * CMAS tutorials on running CMAQ on AQS and Azure
+    * If users go through the steps in the online tutorials, they will be able to spin up open access processors and run a test case of the models
+    * CMAS will offer monthly help sessions (1st Friday), user support
+    * Looking for feedback on the tutorials
+
 
 ### Round table updates on cloud computing from the group
 * New or updated work on cloud computing
